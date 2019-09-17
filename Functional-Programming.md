@@ -1,0 +1,3 @@
+Functional Programming is a style of coding that brakes up code into reusable baby functions.  You can then string them together like thing1.thing2.thing3 or nested like thing1(thing2(thing3())).  The goal of this style of programming is reusing your code so you're not writing everything from scratch all the time.  Also by braking things into very small bits you can test your code far more easily.
+
+Functional programming can also help make code more readable.  If functions are named well you can have a series of verbs describing the actions instead of a single more complex block.  This is also a way to make code much dryer, and I was reading that it can be more efficient for the memory but I'm not sure I understood these sections.
