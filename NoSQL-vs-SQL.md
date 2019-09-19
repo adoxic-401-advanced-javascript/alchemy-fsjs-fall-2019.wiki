@@ -1,0 +1,5 @@
+SQL databases are structured query languages that order information as it is being stored in the database.  No SQL is like a big folder that you just dump things in with a label connected to it.
+
+SQL is really good at dealing with lots of information as long as all of that information conforms closely to the expected database tables.  Anything that falls out of that table range will require the creation of a whole new table and creating the connections it needs to any other databases.  Because of this SQL is less flexible for diverse collection of data.  However because it is the preferred database style for vendors because everything is so uniform. 
+
+NoSQL will take in any data you throw at it. It can grow to include many other types of diverse data.  If you want lots of lines of the same kinds of data NoSQL doesn't like this as much and will get very slow. Data that goes into a NoSQL is like a bubble of info with a name on it.  I think I'm not super sure.
