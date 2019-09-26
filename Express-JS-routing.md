@@ -1,0 +1,3 @@
+Routing in servers creates the locations in the url for different information to be accessed.  This creates the locations for different information and http requests.  Routes are what allow servers to separate information and know what the end user is looking for. 
+
+For example if someone wants information about a site they would navigate to something/about and that url information could trigger the api to find the latest work for a site.  A submit page might go to something/submit in order to save the information being input. Routes are like the address book for servers.
