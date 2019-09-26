@@ -1,0 +1,3 @@
+Mongoose is used to validate models to insure that data isn't in weird shape when it goes in. However this compiling needs to be done before stuff is sent to the data base this is done using hooks I think.
+
+Hooks are ways of controlling the execution flow in order to avoid errors and effectively do things. Key words like pre are parts of hooks?  I'm not really sure that I am getting this reading. I think that pre and post used to control execution.  And that seems to be the core of how hooks work. 
