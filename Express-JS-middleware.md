@@ -1,0 +1,3 @@
+Express JS middleware manage tasks between the sever requests and the response being passed up to other functions.  They deal mostly in the req, res areas of server requests. 
+
+One of the main areas that middleware is used is for error finding and management.  A middle where function can check that requests and responses are the data type that is expected or required for downstream code to function.  Some of these errors could be silent or difficult to track without something in the middle to check the information.
