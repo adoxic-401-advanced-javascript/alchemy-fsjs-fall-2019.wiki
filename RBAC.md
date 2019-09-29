@@ -1,0 +1,5 @@
+Role based access control is a way limiting what people can access what information.  The goal of this is to limit the number of points on entree into a system.  The more people have access to a system the more pores it becomes.  There have been large scale data breaches that came down to someone logging on with secure credentials in a public coffee shop's wifi.
+
+However, when you limit who can access stuff you inconvenience people and then they start writing passwords down on sticky notes on their computer.  I once worked at a company that had access to thousands of SSNs, and complete user data and the password to access this was written down next to the computer.  This same company also had secured access doors but people let each other in all the time because the desire not to be "that person" is so high.  No one wants to be the stickler jerk who makes you sign in and get a waver at the front desk.
+
+I think one of the most key aspects of security is making it sustainable, if the process grates of people too much they will start to circumvent it even if doing to is stupid.
