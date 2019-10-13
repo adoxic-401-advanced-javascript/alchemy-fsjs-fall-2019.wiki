@@ -1,0 +1,2 @@
+CLI's are inline terminal apps so you use them inside a terminal app.  One of these apps is Inquirer which asks question and keeps track of answers.  This app is good for servery type questioners or menus where you tally answers and go through things linearly. It isn't very good for any app that needs depends on data that is answered later.  So for example it could be bad if you wanted to do a choose you own adventure game, because choices you make later effect things up and down the line. 
+
