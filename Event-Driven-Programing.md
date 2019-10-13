@@ -1,0 +1,3 @@
+Event driven programming is a programming style where action is driven by user interaction.  This means that there are functions connected to clicks, mouse overs,  drags and any other method of interaction.  In order to do this it runs an event listening loop that waits until there is user interaction to trigger events.  
+
+I don't know what else to say about this. It seems pretty useful to have an ongoing listening loop that then reacts to user input.  Any way to get more user responsiveness seems very good. 
