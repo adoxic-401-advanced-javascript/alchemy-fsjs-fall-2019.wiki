@@ -1,0 +1,3 @@
+Socket.io was so much to use!  It took awhile to get used to the .emit and .on syntax.  Socket.io helps you create a hub that connects different real time communication between clients and web servers. This tool is a good example of event driven programming, it waits for signals from the clients and when they match something on the web server is reacts. 
+
+Getting things talking to each over the internet is really cool and I'm glad we did a in class demo where we really got to see it working between computers.
