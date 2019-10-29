@@ -1,0 +1,5 @@
+State is something that react components have and can be used to manipulate the components that are being rendered. The only correct way to update this property is to use the setState() function that is built into react. The updates the information and starts reconciliation in react which I think is a fancy way of saying that it is updating what will be rendered.  
+
+setState can by async and you should check that if setState is not updating the way you would expect.
+
+setState is easiest when using a class style of react as opposed to a functional style, it is now possible to use state in functional react but it involves hooks.  However if you need to use state component or object oriented react is a better idea because it can be easier to read and manipulate.  Also it may be faster and some people feel that it is better practice and more professional. 
