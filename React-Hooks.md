@@ -1,0 +1,3 @@
+React hooks are a method to use and manipulate state inside of functional react.  Hooks do not work inside of classes.  Hooks were brought in to enable a more functional style of react programming.  useEffect allows for a lot of the same functionality as componentDidMount, componentDidUpdate, and componentWillUnmount.
+
+Primarily the point of this is to use state inside of classes. useEffect seems to auto run every change to the dom and you do not seem to need to specify the part of the life cycle you are targeting. It just auto runs.  State in functional react are an array of states.  Although there is something called cleanup() that is what runs on unmount. You could use that for cleanup after something runs.
