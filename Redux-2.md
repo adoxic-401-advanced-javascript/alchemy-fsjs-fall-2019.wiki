@@ -1,0 +1,3 @@
+Redux is a state management system that can be used with react to create state outside of the react scope.  This scope is built in a store/ reducer that manages these.  Redux should always create a copy of the state then modify it and return it.  You can do it the other way but it is not recommended. 
+
+The state is altered using action objects.  It is best to have separate action creating files. And then to import the title that goes into the reducer and also into where ever file is being called.  Where ever the action is being called needs to be wrapped in a dispatch().   
