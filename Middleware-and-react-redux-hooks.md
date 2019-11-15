@@ -1,0 +1,3 @@
+Middleware patches in layers between the dispatch firing and the reducer firing.  That is what middleware is stuff that is processing in middle steps of the code.
+
+React Reduxs hooks allow you to hook into local state instead of the global.  So if you have a small piece of state that you just need locally and no where else you can still use redux but dialed into that small local piece of data.  This is done with useSelector. 
